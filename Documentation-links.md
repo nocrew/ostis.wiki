@@ -35,6 +35,9 @@ The Atari Forum is shock full of detailed information about the hardware compone
 Waveform timing diagram for GLUE/MMU/Shifter/display:  
 http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=363#p238041
 
+Different clock speeds:  
+http://www.atari-forum.com/viewtopic.php?t=9226
+
 ### Alive
 
 http://alive.atari.org/  TODO: Links to individual articles.
