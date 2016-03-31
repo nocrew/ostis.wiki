@@ -8,7 +8,7 @@ http://dbug.kicks-ass.net/dbugforums/cgi-bin/yabb2/YaBB.pl?num=1362997718
 
 ### Other
 http://pasti.fxatari.com/68kdocs/div68kCycleAccurate.c
-
+http://web.archive.org/web/20091015132715/http://www.trzy.org/files/68knotes.txt
 
 # Datasheets
 
