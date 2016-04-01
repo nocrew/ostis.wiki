@@ -70,3 +70,39 @@ here's the scanline from TNT Crew's "Death of the left border". Interestingly en
     $0007b2 : 10bc 0000                            move.b    #0,(a0)
     $0007b6 : 10bc 0002                            move.b    #2,(a0)
     $0007ba : 51c8 ff5c                            dbra      d0,$718
+***
+Since neither TNT Crew nor Omega stabilized their scanlines - who did?  Swedish New Year demo 1 (89-01-01) includes the "TV snow" screen by TCB (left/right/top)
+
+    $00dda0 : 43f9 00ff 8260                       lea       $ff8260,a1
+    $00ddb8 : 7602                                 moveq     #2,d3
+    $00ddba : 7800                                 moveq     #0,d4
+    $00de32 : 41f9 00ff 820a                       lea       $ff820a,a0
+    ...
+
+    $00de3c : 4e71                                 nop
+    $00de3e : 1283                                 move.b    d3,(a1)
+    $00de40 : 1284                                 move.b    d4,(a1)
+    $00de42 : 720c                                 moveq     #$c,d1
+    $00de44 : 4e71                                 nop
+    $00de46 : 51c9 fffc                            dbra      d1,$de44
+    $00de4a : 4e71                                 nop
+    $00de4c : 4bfa 044e                            lea       $e29c(pc),a5
+    $00de50 : 7a00                                 moveq     #0,d5
+    $00de52 : 1a1c                                 move.b    (a4)+,d5
+    $00de54 : e74d                                 lsl.w     #3,d5
+    $00de56 : 2c35 5000                            move.l    (a5,d5.w),d6
+    $00de5a : 3a35 5004                            move.w    4(a5,d5.w),d5
+    $00de5e : 4bf8 8800                            lea       $ffff8800.w,a5
+    $00de62 : 0dcd 0000                            movep.l   d6,0(a5)
+    $00de66 : 0b8d 0000                            movep.w   d5,0(a5)
+    $00de6a : 4e71                                 nop
+    $00de6c : 4e71                                 nop
+    $00de6e : 4e71                                 nop
+    $00de70 : 1084                                 move.b    d4,(a0)
+    $00de72 : 1083                                 move.b    d3,(a0)
+    $00de74-00de8c                                 39 x nop
+    $00de8e : 1283                                 move.b    d3,(a1)
+    $00de90 : 4e71                                 nop
+    $00de92 : 1284                                 move.b    d4,(a1)
+    $00de94-00dea4                                 9 x nop
+    $00dea6 : 51c8 ff94                            dbra      d0,$de3c
