@@ -37,7 +37,6 @@ http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=363#p238041
 
 Different clock speeds:  
 http://www.atari-forum.com/viewtopic.php?t=9226
-http://www.atari-forum.com/viewtopic.php?f=16&t=24855&sid=c19f1fe460ac0b2470c5ab2e1b664596&start=500#p255662
 
 ### Alive
 
