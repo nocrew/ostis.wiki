@@ -38,6 +38,12 @@ http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=363#p238041
 Different clock speeds:  
 http://www.atari-forum.com/viewtopic.php?t=9226
 
+Discovery of four-pixel hardware scroll:  
+http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=75#p233392
+
+Test case for "Spectrum 512 funny pixels":  
+http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=310#p237119
+
 ### Alive
 
 http://alive.atari.org/  TODO: Links to individual articles.
