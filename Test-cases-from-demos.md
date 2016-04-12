@@ -1,3 +1,17 @@
+Sync lock:
+
+    lea $FFFF8209.w,a0
+    moveq #32,d0
+    wscreen:
+    tst.b (a0)
+    beq.s wscreen
+    sub.b (a0),d0
+    lsl d0,d0
+
+http://www.atari-forum.com/viewtopic.php?f=16&t=24855&start=75#p233428
+
+***
+
 These are all by @troed.
 
 ***
